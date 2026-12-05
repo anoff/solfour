@@ -1,0 +1,121 @@
+{
+  "studio": {
+    "name": "Sol Four",
+    "wordmark": "SOL FOUR",
+    "tagline": "Four games on Mars.",
+    "taglineStatus": "placeholder \u2014 Andreas to pick",
+    "url": "https://solfour.app",
+    "intro": "Each has its own look, all under one studio, and all of them play in your browser.",
+    "authorName": "Andreas",
+    "authorUrl": "https://github.com/anoff",
+    "about": "Sol Four is Andreas's studio for browser games on Mars. He builds them as a solo developer. The four games share a home and a mark; each one keeps its own look.",
+    "sourceLabel": "Source on GitHub",
+    "sourceUrl": "https://github.com/anoff/solfour"
+  },
+  "games": [
+    {
+      "slug": "areoid",
+      "name": "Areoid",
+      "signature": "#FF7A3D",
+      "url": "https://areoid.solfour.app",
+      "urlStatus": "live",
+      "genre": "Terraforming simulator",
+      "body": "Mars here is cold, dry and airless. You seal a region, warm it, melt its ice, and grow an engineered bloom inside. Build more sealed gardens and thicken their air until the planet can hold life in the open, then take every seal down at once and race the bloom across the world before the program's mandate is revoked. A mission takes eight to ten minutes.",
+      "runsOn": [
+        {
+          "icon": "browser",
+          "label": "Browser"
+        },
+        {
+          "icon": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "icon": "phone-tablet",
+          "label": "Phone and tablet"
+        }
+      ],
+      "playLabel": "Play in browser",
+      "statusLabel": "Live"
+    },
+    {
+      "slug": "pioneer",
+      "name": "Pioneer",
+      "signature": "#4FD6E6",
+      "url": "https://pioneer.solfour.app",
+      "urlStatus": "live",
+      "genre": "Mining and tower defence",
+      "body": "You work from a Hab on the rust of Mars. From there you claim ore fields with outposts and drills, and fly the haul home on a network of drones. Raiders come for that network, so you smelt ore into iron and raise towers to defend it. Data brought home becomes research, and each breakthrough lets you pick a new tool for the expedition.",
+      "runsOn": [
+        {
+          "icon": "browser",
+          "label": "Browser"
+        },
+        {
+          "icon": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "icon": "phone",
+          "label": "Phone"
+        }
+      ],
+      "playLabel": "Play in browser",
+      "statusLabel": "Live"
+    },
+    {
+      "slug": "domes",
+      "name": "Domes",
+      "signature": "#35B8A8",
+      "url": "https://domes.solfour.app",
+      "urlStatus": "live",
+      "genre": "Cosy economy builder",
+      "body": "A frontier settlement on Mars, among resin groves, basalt and dust. You lay roads between flags and watch every ware carried by hand from one place to the next. Grow farms, workshops and mines into a chain of domes, and keep the colony fed and tooled. A First Landing scenario and a sandbox both save in the browser; play alone, or with a friend in 2-player multiplayer over a shared link.",
+      "runsOn": [
+        {
+          "icon": "browser",
+          "label": "Browser"
+        },
+        {
+          "icon": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "icon": "phone",
+          "label": "Phone"
+        },
+        {
+          "icon": "users",
+          "label": "2-player multiplayer"
+        }
+      ],
+      "playLabel": "Play in browser",
+      "statusLabel": "Live"
+    },
+    {
+      "slug": "tharsis",
+      "name": "Tharsis",
+      "signature": "#4B3F6B",
+      "url": "https://tharsis.solfour.app",
+      "urlStatus": "live",
+      "genre": "Mars exploration sim",
+      "body": "You stand on real Martian ground, under a Martian sky. Pick a site on the globe, then drive, walk or fly out from it as far as you like. The land keeps going around you, across the whole planet, and you go at your own pace.",
+      "runsOn": [
+        {
+          "icon": "browser",
+          "label": "Browser"
+        },
+        {
+          "icon": "desktop",
+          "label": "Desktop"
+        },
+        {
+          "icon": "phone-tablet",
+          "label": "Phone and tablet"
+        }
+      ],
+      "playLabel": "Play in browser",
+      "statusLabel": "Live"
+    }
+  ]
+}
