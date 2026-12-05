@@ -16,7 +16,7 @@ const knownIcons = new Set(['browser', 'desktop', 'phone', 'phone-tablet', 'user
 
 const expectedGenres = {
   areoid: 'Terraforming simulator',
-  prospectors: 'Mining and tower defence',
+  pioneer: 'Mining and tower defence',
   domes: 'Cosy economy builder',
   tharsis: 'Mars exploration sim',
 };
@@ -55,7 +55,15 @@ test('every game has the exact genre from the art direction', () => {
     seen.add(game.slug);
   }
   assert.deepEqual([...seen].sort(), Object.keys(expectedGenres).sort());
-  assert.equal(data.games.find((game) => game.slug === 'tharsis').name, 'Tharsis');
+  const expectedNames = {
+    areoid: 'Areoid',
+    pioneer: 'Pioneer',
+    domes: 'Domes',
+    tharsis: 'Tharsis',
+  };
+  for (const game of data.games) {
+    assert.equal(game.name, expectedNames[game.slug], `${game.slug} name`);
+  }
 });
 
 test('every game has a body and runs-on icons, and no controls copy', () => {
@@ -89,7 +97,7 @@ test('every game has a body and runs-on icons, and no controls copy', () => {
     domes.runsOn.some(
       (item) => item.icon === 'users' && item.label === '2-player multiplayer',
     ),
-    'Dust & Domes should have a 2-player multiplayer users icon',
+    'Domes should have a 2-player multiplayer users icon',
   );
   assert.match(domes.body, /2-player multiplayer/);
   assert.doesNotMatch(cardSource, /game\.controls/);

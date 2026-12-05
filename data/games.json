@@ -39,10 +39,10 @@
       "statusLabel": "Live"
     },
     {
-      "slug": "prospectors",
-      "name": "Red Dust Prospectors",
+      "slug": "pioneer",
+      "name": "Pioneer",
       "signature": "#4FD6E6",
-      "url": "https://prospectors.solfour.app",
+      "url": "https://pioneer.solfour.app",
       "urlStatus": "live",
       "genre": "Mining and tower defence",
       "body": "You work from a Hab on the rust of Mars. From there you claim ore fields with outposts and drills, and fly the haul home on a network of drones. Raiders come for that network, so you smelt ore into iron and raise towers to defend it. Data brought home becomes research, and each breakthrough lets you pick a new tool for the expedition.",
@@ -65,7 +65,7 @@
     },
     {
       "slug": "domes",
-      "name": "Dust & Domes",
+      "name": "Domes",
       "signature": "#35B8A8",
       "url": "https://domes.solfour.app",
       "urlStatus": "live",
