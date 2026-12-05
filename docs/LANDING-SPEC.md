@@ -84,8 +84,8 @@ Current URLs, checked 2026-11-21 — **do not invent hosts**:
 | Game | `url` | Status |
 |---|---|---|
 | Areoid | `null` | TODO. Planned CI host `areoid.solfour.app` is not live. `https://areoid.anoff.io/` exists but returns HTTP Basic 401 and is not documented in `anoff/areoid`. |
-| Red Dust Prospectors | `https://prospectors.anoff.io/` | Live (200). From `anoff/red-dust` README / Pages. |
-| Dust & Domes | `https://anoff.github.io/dust-and-domes/` | Live (200). Repo homepage + Pages on `main`. Planned `domes.solfour.app` is not live. |
+| Pioneer | `https://prospectors.anoff.io/` | Live (200). From `anoff/red-dust` README / Pages. |
+| Domes | `https://anoff.github.io/dust-and-domes/` | Live (200). Repo homepage + Pages on `main`. Planned `domes.solfour.app` is not live. |
 | Tharsis | `null` | TODO. No live URL found. Planned `tharsis.solfour.app` is not live. |
 
 When a TODO URL is confirmed, change only the data file.
@@ -104,7 +104,7 @@ When a TODO URL is confirmed, change only the data file.
 1. **Studio name / wordmark still unlocked.** Set `SOL FOUR` in Outfit Bold for now; there is no drawn wordmark to ship.
 2. **Tagline** is a placeholder (“Four games on Mars.”) until Andreas picks one.
 3. **Areoid and Tharsis hrefs** are TODO, as in the table above. Confirm `areoid.anoff.io` (currently Basic-auth gated) before linking it.
-4. Planned CI subdomains (`areoid.solfour.app`, `prospectors.solfour.app`, `domes.solfour.app`, `tharsis.solfour.app`) are the future hosts; they are not live and must not be used as links yet. `solfour.app` itself is also not live until DNS is pointed.
+4. Planned CI subdomains (`areoid.solfour.app`, `pioneer.solfour.app`, `domes.solfour.app`, `tharsis.solfour.app`) are the future hosts; they are not live and must not be used as links yet. `solfour.app` itself is also not live until DNS is pointed.
 5. DNS for `solfour.app` and later game subdomains is Andreas’s, not this PR.
 
 ## Out of scope

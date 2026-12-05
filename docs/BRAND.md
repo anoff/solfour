@@ -25,9 +25,9 @@ Masters live in `splash/`. Each game has a 16:9 master at 1920×1080 and a 9:16 
 On a full-bleed key-art field, with a soft ink vignette at the top and a stronger one at the bottom so cream type stays readable:
 
 - **Top-left** — the same corner on every crop. The locked studio favicon from `favicons-final/studio/`, then “a Sol Four game” in Outfit 500, cream `#EFE6D2`.
-- **Bottom-left** of the safe area: the game’s locked favicon as a small brand glyph, then the game wordmark in Outfit 700, cream, slightly tracked. Red Dust Prospectors uses a two-line mark (Outfit 600 kicker “RED DUST” over Outfit 700 “PROSPECTORS”). Under the wordmark, a thin loading bar: an ink pill, a cream track, and a fill in the game’s signature colour, about 68% full. Under the bar, the subdomain in Outfit 400, cream at about 60%.
+- **Bottom-left** of the safe area: the game’s locked favicon as a small brand glyph, then the game wordmark in Outfit 700, cream, slightly tracked. Pioneer uses a one-line mark (Outfit 700 “PIONEER”). Under the wordmark, a thin loading bar: an ink pill, a cream track, and a fill in the game’s signature colour, about 68% full. Under the bar, the subdomain in Outfit 400, cream at about 60%.
 
-Shared primaries remain cream `#EFE6D2`, ink `#1B1E2B`, rust `#C2582F`. Loading-bar fills use the signatures: Areoid `#FF7A3D`, Prospectors `#4FD6E6`, Dust & Domes `#35B8A8`, Tharsis `#4B3F6B`.
+Shared primaries remain cream `#EFE6D2`, ink `#1B1E2B`, rust `#C2582F`. Loading-bar fills use the signatures: Areoid `#FF7A3D`, Pioneer `#4FD6E6`, Domes `#35B8A8`, Tharsis `#4B3F6B`.
 
 ### Safe areas
 
@@ -43,8 +43,8 @@ Keep all type and marks inside these insets so neither crop clips chrome on a ph
 Each game keeps its own art style.
 
 - **Areoid** — the existing flat planet painting, on the studio ink field.
-- **Red Dust Prospectors** — the low-poly chibi prospector (faceted cream helmet, grey ear pods, dark teal visor, two glowing cyan eyes, rust scarf) on rust ground, with **no antenna**.
-- **Dust & Domes** — the hand-painted cream habitat and settler on hex-cracked ochre soil.
+- **Pioneer** — the low-poly chibi prospector (faceted cream helmet, grey ear pods, dark teal visor, two glowing cyan eyes, rust scarf) on rust ground, with **no antenna**.
+- **Domes** — the hand-painted cream habitat and settler on hex-cracked ochre soil.
 - **Tharsis** — the closed pressurised rover and the astronaut standing on real Martian ground in the painterly dusk-canyon style, not floating.
 
 Working key-art plates (without typography) sit in `art/keys/`.
@@ -64,8 +64,8 @@ Reduced motion: static layout, bar already full, 80 ms fades.
 | Game | 16:9 | 9:16 |
 |---|---|---|
 | Areoid | `splash/areoid-16x9.png` | `splash/areoid-9x16.png` |
-| Red Dust Prospectors | `splash/prospectors-16x9.png` | `splash/prospectors-9x16.png` |
-| Dust & Domes | `splash/domes-16x9.png` | `splash/domes-9x16.png` |
+| Pioneer | `splash/prospectors-16x9.png` | `splash/prospectors-9x16.png` |
+| Domes | `splash/domes-16x9.png` | `splash/domes-9x16.png` |
 | Tharsis | `splash/tharsis-16x9.png` | `splash/tharsis-9x16.png` |
 
 A contact sheet of all eight is at `splash-sheet.png`.
@@ -80,17 +80,17 @@ A contact sheet of all eight is at `splash-sheet.png`.
 
 | Token | Hex | Source | Adjusts |
 |---|---|---|---|
-| Cream | `#EFE6D2` | Tharsis HUD cream (already in the earlier franchise draft) | Areoid / Prospectors `--ink` `#F6EDE6` (a touch warmer); Dust & Domes `--light` `#F5F2EB` and glyph cream `#F2E8D5` (a touch duskier). In-game text tokens can stay; studio chrome uses this cream. |
-| Ink | `#1B1E2B` | Tharsis indigo / deep sky | Areoid / Prospectors `--bg` `#0B0706` and `--panel` `#16100D` stay for in-game glass; studio chrome uses this cooler ink. Dust & Domes `--inset` `#252D32` is already a close cool dark. |
-| Rust | `#C2582F` | Tharsis hardware rust-orange | A calmer cousin of Areoid / Prospectors `--accent` `#FF7A3D` (those games keep the hotter orange as their signature). Almost Dust & Domes `--rust` `#BD6547` (slightly cleaner and more orange). |
+| Cream | `#EFE6D2` | Tharsis HUD cream (already in the earlier franchise draft) | Areoid / Pioneer `--ink` `#F6EDE6` (a touch warmer); Domes `--light` `#F5F2EB` and glyph cream `#F2E8D5` (a touch duskier). In-game text tokens can stay; studio chrome uses this cream. |
+| Ink | `#1B1E2B` | Tharsis indigo / deep sky | Areoid / Pioneer `--bg` `#0B0706` and `--panel` `#16100D` stay for in-game glass; studio chrome uses this cooler ink. Domes `--inset` `#252D32` is already a close cool dark. |
+| Rust | `#C2582F` | Tharsis hardware rust-orange | A calmer cousin of Areoid / Pioneer `--accent` `#FF7A3D` (those games keep the hotter orange as their signature). Almost Domes `--rust` `#BD6547` (slightly cleaner and more orange). |
 
 ### Per-game signatures
 
 | Game | Hex | Already is | Role |
 |---|---|---|---|
 | Areoid | `#FF7A3D` | `--accent` | CTA and "this is Areoid" orange |
-| Red Dust Prospectors | `#4FD6E6` | `tower-fire` / hero visor | The teal-cyan that lifts the hero off the rust ground |
-| Dust & Domes | `#35B8A8` | Player-0 teal / territory wash | Land, player, and calm settler accent |
+| Pioneer | `#4FD6E6` | `tower-fire` / hero visor | The teal-cyan that lifts the hero off the rust ground |
+| Domes | `#35B8A8` | Player-0 teal / territory wash | Land, player, and calm settler accent |
 | Tharsis | `#4B3F6B` | Palette violet (shadow / depth) | Ident colour for the rover game; HUD rust stays for warnings only |
 
 ## Subdomains
@@ -99,8 +99,8 @@ A contact sheet of all eight is at `splash-sheet.png`.
 |---|---|
 | Studio home | `solfour.app` |
 | Areoid | `areoid.solfour.app` |
-| Red Dust Prospectors | `prospectors.solfour.app` |
-| Dust & Domes | `domes.solfour.app` |
+| Pioneer | `pioneer.solfour.app` |
+| Domes | `domes.solfour.app` |
 | Tharsis | `tharsis.solfour.app` |
 
 ## Favicons vs showcase cards
@@ -113,6 +113,6 @@ The locked favicon set lives in `favicons-final/<name>/`. Earlier rounds are kep
 |---|---|---|
 | Studio | v1 | Cream Sol disc, cream orbit, rust fourth-planet dot |
 | Areoid | v2 | Orange planet with a terminator, cream polar cap, teal patch and craters |
-| Prospectors | v3 | Chibi cream helmet, dark teal visor, two cyan eyes, rust scarf; no antenna |
-| Dust & Domes | v2 | Cream habitat, metal ribs, rust belt, warm door and porthole |
+| Pioneer | v3 | Chibi cream helmet, dark teal visor, two cyan eyes, rust scarf; no antenna |
+| Domes | v2 | Cream habitat, metal ribs, rust belt, warm door and porthole |
 | Tharsis | v4 | Dusk sky, cream/peach sun, cream peak with a dusty-violet flank, rust plain edge to edge |
