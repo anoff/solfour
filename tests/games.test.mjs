@@ -9,7 +9,9 @@ const data = JSON.parse(readFileSync(join(root, 'data/games.json'), 'utf8'));
 const tokens = JSON.parse(readFileSync(join(root, 'data/tokens.json'), 'utf8'));
 const css = readFileSync(join(root, 'src/styles/global.css'), 'utf8');
 const cardSource = readFileSync(join(root, 'src/components/GameCard.astro'), 'utf8');
+const iconsSource = readFileSync(join(root, 'src/components/PlatformIcons.astro'), 'utf8');
 const hex = /^#[0-9A-Fa-f]{6}$/;
+const knownIcons = new Set(['browser', 'desktop', 'phone', 'phone-tablet', 'touch']);
 
 const expectedGenres = {
   areoid: 'Terraforming simulator',
@@ -55,13 +57,40 @@ test('every game has the exact genre from the art direction', () => {
   assert.equal(data.games.find((game) => game.slug === 'tharsis').name, 'Tharsis');
 });
 
+test('every game has a body and runs-on icons, and no controls copy', () => {
+  for (const game of data.games) {
+    assert.equal(typeof game.body, 'string', `${game.slug} body`);
+    const sentences = game.body
+      .trim()
+      .split(/(?<=[.?!])\s+/)
+      .filter(Boolean);
+    assert.ok(
+      sentences.length >= 2 && sentences.length <= 4,
+      `${game.slug} should be 2–4 sentences, got ${sentences.length}`,
+    );
+    assert.equal(game.controls, undefined, `${game.slug} must not keep controls text`);
+    assert.equal(game.pitch, undefined, `${game.slug} must not keep the old pitch field`);
+    assert.ok(Array.isArray(game.runsOn) && game.runsOn.length > 0, `${game.slug} runsOn`);
+    assert.ok(game.runsOn.some((item) => item.icon === 'browser'), `${game.slug} browser`);
+    for (const item of game.runsOn) {
+      assert.ok(knownIcons.has(item.icon), `${game.slug} unknown icon ${item.icon}`);
+      assert.ok(typeof item.label === 'string' && item.label.length > 0, `${game.slug} icon label`);
+    }
+  }
+  assert.doesNotMatch(cardSource, /game\.controls/);
+  assert.doesNotMatch(cardSource, /game\.pitch/);
+  assert.doesNotMatch(cardSource, /coming soon/i);
+  assert.match(cardSource, /PlatformIcons/);
+  assert.match(iconsSource, /aria-label=\{item\.label\}/);
+  assert.match(iconsSource, /<title>\{item\.label\}<\/title>/);
+});
+
 test('no card is coming soon', () => {
   for (const game of data.games) {
     assert.notEqual(game.url, null, `${game.slug} url`);
     assert.notEqual(game.urlStatus, 'TODO', `${game.slug} urlStatus`);
     assert.notEqual(game.statusLabel, 'Coming soon', `${game.slug} statusLabel`);
   }
-  assert.doesNotMatch(cardSource, /coming soon/i);
 });
 
 test('Tailwind theme hexes match data/tokens.json', () => {

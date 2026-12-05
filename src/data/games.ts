@@ -14,20 +14,51 @@ export type Studio = {
   sourceUrl: string;
 };
 
+export type PlatformIconId =
+  | 'browser'
+  | 'desktop'
+  | 'phone'
+  | 'phone-tablet'
+  | 'touch';
+
+export type PlatformSupport = {
+  icon: PlatformIconId;
+  label: string;
+};
+
 export type Game = {
   slug: string;
   name: string;
   signature: string;
   url: string;
   urlStatus: string;
-  pitch: string;
   genre: string;
-  platform: string;
-  controls: string;
-  session?: string;
+  body: string;
+  runsOn: PlatformSupport[];
   playLabel: string;
   statusLabel: string;
 };
 
+const PLATFORM_ICONS = [
+  'browser',
+  'desktop',
+  'phone',
+  'phone-tablet',
+  'touch',
+] as const satisfies readonly PlatformIconId[];
+
+function asPlatformIcon(icon: string): PlatformIconId {
+  if ((PLATFORM_ICONS as readonly string[]).includes(icon)) {
+    return icon as PlatformIconId;
+  }
+  throw new Error(`Unknown platform icon: ${icon}`);
+}
+
 export const studio: Studio = source.studio;
-export const games: Game[] = source.games;
+export const games: Game[] = source.games.map((game) => ({
+  ...game,
+  runsOn: game.runsOn.map((item) => ({
+    icon: asPlatformIcon(item.icon),
+    label: item.label,
+  })),
+}));

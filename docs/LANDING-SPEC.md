@@ -112,3 +112,7 @@ When a TODO URL is confirmed, change only the data file.
 - Per-game landing or press-kit pages (the pack is already laid out for them later).
 - Rewriting showcase cards, favicons, or key art.
 - Shipping rejected sting takes B and C, or any working-CI folder (`favicons/`, `favicons-v2`–`v4`, `splash/`, `refs/`, `compare-*`, `art/keys/`, `domes-art-pre-*`).
+
+## Implementation notes (PR 1)
+
+The landing in this repository follows later approvals that supersede parts of the handoff above: every card links to `https://<slug>.solfour.app` and is Live; controls text is not shown; each card carries a title, the exact genre subtitle, a short body, and a Lucide runs-on icon row. The Areoid showcase card shipped here is the art-approved December 2026 1024×1024 painting (no logo). Cloudflare Pages deploy is documented in the README.

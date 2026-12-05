@@ -19,11 +19,14 @@
       "signature": "#FF7A3D",
       "url": "https://areoid.solfour.app",
       "urlStatus": "live",
-      "pitch": "Seal a region of Mars, grow the bloom inside, and open the sky.",
       "genre": "Terraforming simulator",
-      "platform": "Phone, tablet and desktop",
-      "controls": "Drag and pinch the globe; tap a region to work it. Pause, or run time at 1×, 2× or 3×.",
-      "session": "A mission takes 8–10 minutes.",
+      "body": "Mars here is cold, dry and airless. You seal a region, warm it, melt its ice, and grow an engineered bloom inside. Build more sealed gardens and thicken their air until the planet can hold life in the open, then take every seal down at once and race the bloom across the world before the program's mandate is revoked. A mission takes eight to ten minutes.",
+      "runsOn": [
+        { "icon": "browser", "label": "Browser" },
+        { "icon": "desktop", "label": "Desktop" },
+        { "icon": "phone-tablet", "label": "Phone and tablet" },
+        { "icon": "touch", "label": "Touch" }
+      ],
       "playLabel": "Play in browser",
       "statusLabel": "Live"
     },
@@ -33,10 +36,14 @@
       "signature": "#4FD6E6",
       "url": "https://prospectors.solfour.app",
       "urlStatus": "live",
-      "pitch": "Claim ore fields from your Hab, fly the haul home, and defend the network.",
       "genre": "Mining and tower defence",
-      "platform": "Phone first, also desktop",
-      "controls": "Drag to move, or use WASD or the arrow keys. The hero attacks on its own. Build from the bar at the bottom.",
+      "body": "You work from a Hab on the rust of Mars. From there you claim ore fields with outposts and drills, and fly the haul home on a network of drones. Raiders come for that network, so you smelt ore into iron and raise towers to defend it. Data brought home becomes research, and each breakthrough lets you pick a new tool for the expedition.",
+      "runsOn": [
+        { "icon": "browser", "label": "Browser" },
+        { "icon": "desktop", "label": "Desktop" },
+        { "icon": "phone", "label": "Phone" },
+        { "icon": "touch", "label": "Touch" }
+      ],
       "playLabel": "Play in browser",
       "statusLabel": "Live"
     },
@@ -46,10 +53,14 @@
       "signature": "#35B8A8",
       "url": "https://domes.solfour.app",
       "urlStatus": "live",
-      "pitch": "Lay roads, watch every ware carried by hand, and grow a chain of domes.",
       "genre": "Cosy economy builder",
-      "platform": "Phone and desktop",
-      "controls": "Drag to pan, pinch or scroll to zoom. Tap the ground to build, tap a flag to lay a road.",
+      "body": "A frontier settlement on Mars, among resin groves, basalt and dust. You lay roads between flags and watch every ware carried by hand from one place to the next. Grow farms, workshops and mines into a chain of domes, and keep the colony fed and tooled. A First Landing scenario and a sandbox both save in the browser.",
+      "runsOn": [
+        { "icon": "browser", "label": "Browser" },
+        { "icon": "desktop", "label": "Desktop" },
+        { "icon": "phone", "label": "Phone" },
+        { "icon": "touch", "label": "Touch" }
+      ],
       "playLabel": "Play in browser",
       "statusLabel": "Live"
     },
@@ -59,11 +70,14 @@
       "signature": "#4B3F6B",
       "url": "https://tharsis.solfour.app",
       "urlStatus": "live",
-      "pitch": "Pick a site on the globe and drive, walk or fly across real Mars.",
       "genre": "Mars exploration sim",
-      "platform": "Phone, tablet and desktop",
-      "controls": "WASD or arrows to drive or walk, mouse to look. On a phone, a stick on the left and drag to look.",
-      "session": "Open-ended; you go as far as you like.",
+      "body": "You stand on real Martian ground, under a Martian sky. Pick a site on the globe, then drive, walk or fly out from it as far as you like. The land keeps going around you, across the whole planet, and you go at your own pace.",
+      "runsOn": [
+        { "icon": "browser", "label": "Browser" },
+        { "icon": "desktop", "label": "Desktop" },
+        { "icon": "phone-tablet", "label": "Phone and tablet" },
+        { "icon": "touch", "label": "Touch" }
+      ],
       "playLabel": "Play in browser",
       "statusLabel": "Live"
     }

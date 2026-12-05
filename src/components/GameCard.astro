@@ -1,5 +1,6 @@
 ---
 import type { Game } from '../data/games';
+import PlatformIcons from './PlatformIcons.astro';
 
 interface Props {
   game: Game;
@@ -7,9 +8,6 @@ interface Props {
 
 const { game } = Astro.props;
 const cardSrc = `/games/${game.slug}/card-512.webp`;
-const platformLine = game.session
-  ? `${game.platform} · ${game.session}`
-  : game.platform;
 ---
 
 <a
@@ -34,9 +32,8 @@ const platformLine = game.session
       >
     </p>
     <p class="text-sm font-semibold text-ink">{game.genre}</p>
-    <p class="text-sm text-ink">{game.pitch}</p>
-    <p class="text-sm text-muted">{platformLine}</p>
-    <p class="text-sm text-muted">{game.controls}</p>
+    <p class="text-sm text-ink">{game.body}</p>
+    <PlatformIcons items={game.runsOn} />
     <p class="min-h-11 pt-1 text-sm font-semibold text-ink">
       {game.playLabel}
       <span class="font-normal text-muted"> · {game.statusLabel}</span>
