@@ -44,5 +44,5 @@ SOFTWARE.
 
 These icons are vendored from Lucide v1.87.0 for the landing page
 runs-on row: app-window (browser), monitor (desktop), tablet-smartphone
-and smartphone (phone / phone and tablet), and pointer (touch).
+and smartphone (phone / phone and tablet), and users (2-player multiplayer).
 Lucide is ISC; monitor and smartphone are also derived from Feather (MIT).

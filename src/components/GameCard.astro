@@ -34,9 +34,6 @@ const cardSrc = `/games/${game.slug}/card-512.webp`;
     <p class="text-sm font-semibold text-ink">{game.genre}</p>
     <p class="text-sm text-ink">{game.body}</p>
     <PlatformIcons items={game.runsOn} />
-    <p class="min-h-11 pt-1 text-sm font-semibold text-ink">
-      {game.playLabel}
-      <span class="font-normal text-muted"> · {game.statusLabel}</span>
-    </p>
+    <p class="min-h-11 pt-1 text-sm font-semibold text-ink">{game.playLabel}</p>
   </div>
 </a>

@@ -19,7 +19,7 @@ export type PlatformIconId =
   | 'desktop'
   | 'phone'
   | 'phone-tablet'
-  | 'touch';
+  | 'users';
 
 export type PlatformSupport = {
   icon: PlatformIconId;
@@ -44,7 +44,7 @@ const PLATFORM_ICONS = [
   'desktop',
   'phone',
   'phone-tablet',
-  'touch',
+  'users',
 ] as const satisfies readonly PlatformIconId[];
 
 function asPlatformIcon(icon: string): PlatformIconId {

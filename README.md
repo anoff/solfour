@@ -6,7 +6,7 @@ A static [Astro](https://astro.build) + [Tailwind](https://tailwindcss.com) site
 
 The Areoid showcase card (`assets/games/areoid/card.png`, with `card.webp` and the landing-grid `card-512.webp`) is the art-approved 1024×1024 painting from December 2026. The page serves only `public/games/<slug>/card-512.webp`.
 
-Runs-on icons on each card are a vendored monochrome Lucide (ISC; some paths also MIT/Feather) line set. Paths and the license text live in `src/components/icons/lucide-LICENSE.txt` and `PlatformIcons.astro`.
+Runs-on icons on each card are a vendored monochrome Lucide (ISC; some paths also MIT/Feather) line set: browser, desktop, and phone or phone-and-tablet as the docs support, plus a users icon on Dust & Domes for 2-player multiplayer. There is no touch/hand icon. Paths and the license text live in `src/components/icons/lucide-LICENSE.txt` and `PlatformIcons.astro`. The play label is “Play in browser” with no Live status.
 
 
 ## Develop
@@ -32,7 +32,7 @@ CI runs the same test, `astro check`, and build on pull requests. Pushes to `mas
 - The wordmark is typeset `SOL FOUR` in Outfit Bold. The studio name is not locked, and there is no drawn wordmark yet.
 - The tagline “Four games on Mars.” is a placeholder until Andreas picks one.
 - Every game card links to its planned `*.solfour.app` host. DNS for those subdomains is Andreas’s.
-- The About section names Andreas and links to [github.com/anoff](https://github.com/anoff).
+- The footer credits Andreas and links to [github.com/anoff](https://github.com/anoff). The page has no About section and no Source on GitHub link.
 
 ## Cloudflare Pages setup
 

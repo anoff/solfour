@@ -10,8 +10,9 @@ const tokens = JSON.parse(readFileSync(join(root, 'data/tokens.json'), 'utf8'));
 const css = readFileSync(join(root, 'src/styles/global.css'), 'utf8');
 const cardSource = readFileSync(join(root, 'src/components/GameCard.astro'), 'utf8');
 const iconsSource = readFileSync(join(root, 'src/components/PlatformIcons.astro'), 'utf8');
+const pageSource = readFileSync(join(root, 'src/pages/index.astro'), 'utf8');
 const hex = /^#[0-9A-Fa-f]{6}$/;
-const knownIcons = new Set(['browser', 'desktop', 'phone', 'phone-tablet', 'touch']);
+const knownIcons = new Set(['browser', 'desktop', 'phone', 'phone-tablet', 'users']);
 
 const expectedGenres = {
   areoid: 'Terraforming simulator',
@@ -72,17 +73,47 @@ test('every game has a body and runs-on icons, and no controls copy', () => {
     assert.equal(game.pitch, undefined, `${game.slug} must not keep the old pitch field`);
     assert.ok(Array.isArray(game.runsOn) && game.runsOn.length > 0, `${game.slug} runsOn`);
     assert.ok(game.runsOn.some((item) => item.icon === 'browser'), `${game.slug} browser`);
+    assert.equal(game.playLabel, 'Play in browser', `${game.slug} playLabel`);
+    assert.equal(
+      game.runsOn.some((item) => item.icon === 'touch'),
+      false,
+      `${game.slug} must not have a touch icon`,
+    );
     for (const item of game.runsOn) {
       assert.ok(knownIcons.has(item.icon), `${game.slug} unknown icon ${item.icon}`);
       assert.ok(typeof item.label === 'string' && item.label.length > 0, `${game.slug} icon label`);
     }
   }
+  const domes = data.games.find((game) => game.slug === 'domes');
+  assert.ok(
+    domes.runsOn.some(
+      (item) => item.icon === 'users' && item.label === '2-player multiplayer',
+    ),
+    'Dust & Domes should have a 2-player multiplayer users icon',
+  );
+  assert.match(domes.body, /2-player multiplayer/);
   assert.doesNotMatch(cardSource, /game\.controls/);
   assert.doesNotMatch(cardSource, /game\.pitch/);
+  assert.doesNotMatch(cardSource, /game\.statusLabel/);
   assert.doesNotMatch(cardSource, /coming soon/i);
   assert.match(cardSource, /PlatformIcons/);
+  assert.match(cardSource, /game\.playLabel/);
+  assert.doesNotMatch(iconsSource, /item\.icon === 'touch'/);
   assert.match(iconsSource, /aria-label=\{item\.label\}/);
   assert.match(iconsSource, /<title>\{item\.label\}<\/title>/);
+});
+
+test('the page has no About section, no Source on GitHub link, and no studio-of-Andreas copy', () => {
+  assert.doesNotMatch(pageSource, />About</);
+  assert.doesNotMatch(pageSource, /studio\.about/);
+  assert.doesNotMatch(pageSource, /studio\.sourceUrl/);
+  assert.doesNotMatch(pageSource, /studio\.sourceLabel/);
+  assert.doesNotMatch(pageSource, /Source on GitHub/i);
+  assert.doesNotMatch(pageSource, /solo developer/i);
+  assert.doesNotMatch(pageSource, /Andreas's studio/i);
+  assert.doesNotMatch(pageSource, /studio of Andreas/i);
+  assert.match(pageSource, /studio\.authorName/);
+  assert.match(pageSource, /studio\.authorUrl/);
 });
 
 test('no card is coming soon', () => {
